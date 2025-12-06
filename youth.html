@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Kovács Bálint">
+  <meta name="description" content="HandL - Ügyintézési útmutató diákoknak és fiataloknak. Bankszámla, diákigazolvány, ösztöndíj, első munka.">
+
+  <title>HandL - Diák / Fiatal</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="fejlec">
+    <a class="logo" href="index.html">HandL</a>
+
+    <button class="menu-gomb">
+      ☰
+    </button>
+
+    <nav id="navigacio" class="navigacio">
+      <ul>
+        <li><a href="index.html">Kezdőlap</a></li>
+        <li><a href="youth.html" >Diák/Fiatal</a></li>
+        <li><a href="adult.html">Felnőtt</a></li>
+        <li><a href="guide.html">Segéd</a></li>
+        <li><a href="contact.html">Kapcsolat</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="oldal-fejlec">
+      <h1>Diák / Fiatal ügyintézés</h1>
+      <p>Segítünk az első önálló ügyekben: diákigazolvány, bankszámla, ösztöndíj, első munka, albérlet.</p>
+    </section>
+
+    <section class="kartya-flex">
+
+        <article class="kartya">
+            <span class="kartya-ikon">🎓</span>
+            <h2>Diákigazolvány & NEK kártya</h2>
+            <p>Mit kell vinni? Hol kell igényelni? Mennyi idő alatt készül el?</p>
+            <a href="#" class="kartya-link">Mutasd</a>
+        </article>
+
+        <article class="kartya">
+            <span class="kartya-ikon">💳</span>
+            <h2>Első bankszámla</h2>
+            <p>Költségek, dokumentumok, életkori feltételek. A legfontosabb tudnivalók.</p>
+            <a href="#" class="kartya-link">Mutasd</a>
+        </article>
+
+        <article class="kartya">
+            <span class="kartya-ikon">💼</span>
+            <h2>Első munka / diákmeló</h2>
+            <p>Adózás, munkaszerződés, bejelentés, munkavállalási feltételek.</p>
+            <a href="#" class="kartya-link">Mutasd</a>
+        </article>
+
+        <article class="kartya">
+          <h2>🤔 Egyéb diákügyek</h2>
+          <p>
+            Diákhitel, ösztöndíj, albérlet, kollégium - egyéb ügyek, amikkel hamarosan bővül az oldal.
+          </p>
+          <a href="guide.html">Mutasd a Segédet</a>
+        </article>
+    </section>
+
+    <section class="lepesek-szekcio">
+      <div class="lepesek-doboz" id="lepesek-doboz">
+        <h2 id="lepesek-cim">Válassz egy ügyet a fenti listából</h2>
+        <p id="lepesek-leiras">
+          Kattints egy „Mutasd” linkre valamelyik kártyán, és itt megjelennek hozzá
+          a javasolt lépések, plusz egy hivatalos oldal linkje.
+        </p>
+
+        <ol id="lepesek-lista" class="lepesek-lista">
+        </ol>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="lablec">
+    <p>© <span id="ev"></span> HandL • Ügyintézési útmutató</p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>

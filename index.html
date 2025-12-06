@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Kovács Bálint">
+  <meta name="description" content="HandL - Ügyintézési útmutató fiataloknak és felnőtteknek. Egyszerű, érthető lépések.">
+
+  <title>HandL - Kezdőlap</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="fejlec">
+    <a class="logo" href="index.html">HandL</a>
+
+    <button class="menu-gomb">☰</button>
+
+    <nav id="navigacio" class="navigacio">
+      <ul>
+        <li><a href="index.html">Kezdőlap</a></li>
+        <li><a href="youth.html">Diák/Fiatal</a></li>
+        <li><a href="adult.html">Felnőtt</a></li>
+        <li><a href="guide.html">Segéd</a></li>
+        <li><a href="contact.html">Kapcsolat</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+      <main>
+
+    <!-- Teljes szélességű hero háttérkép, nincs külön <img> -->
+    <section class="hero-szekcio"></section>
+
+    <!-- Szöveges bevezető + gombok -->
+    <section class="bevezeto">
+      <h1>Fogd meg a kapaszkodót az ügyintézéshez.</h1>
+      <p>Közérthető, lépésről-lépésre útmutatók fiataloknak és felnőtteknek.</p>
+
+      <div class="gombsor">
+        <a class="gomb gomb-kiemelt bevezeto-valasz-gomb"
+           href="guide.html"
+           data-tipus="seged">Kezdd el a Segéddel</a>
+
+        <a class="gomb gomb-masodlagos bevezeto-valasz-gomb"
+           href="youth.html"
+           data-tipus="diak">Diák/Fiatal</a>
+
+        <a class="gomb gomb-masodlagos bevezeto-valasz-gomb"
+           href="adult.html"
+           data-tipus="felnott">Felnőtt</a>
+      </div>
+
+      <p id="bevezeto-valasz-szoveg" class="bevezeto-valasz-szoveg">
+        Válassz egy lehetőséget, és röviden megmutatjuk, mire számíthatsz.
+      </p>
+    </section>
+
+    <section class="jatek-szekcio">
+      <div class="jatek-kartya" id="ugy-kviz">
+        <h2>Mini kvíz: mennyire vagy ügyintéző-pro?</h2>
+        <p id="kviz-leiras">
+          Válaszolj néhány rövid kérdésre hétköznapi ügyintézéssel kapcsolatban.
+          A végén megmutatjuk, mennyire vagy felkészült.
+        </p>
+
+        <div id="kviz-kerdes-doboz">
+          <p id="kviz-kerdes-szoveg">
+            A kvíz automatikusan elindul. Válaszd ki a szerinted helyes választ!
+          </p>
+
+          <div id="kviz-valaszok" class="kviz-valaszok">
+            
+          </div>
+        </div>
+
+        <button class="gomb gomb-kiemelt" id="kviz-gomb">
+          Újrajátszom a kvízt
+        </button>
+
+        <p id="kviz-eredmeny" class="kviz-eredmeny"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="lablec">
+    <p>© <span id="ev"></span> HandL • Ügyintézési útmutató</p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

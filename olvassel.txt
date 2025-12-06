@@ -1,0 +1,32 @@
+Készítő neve:
+Kovács Bálint
+
+A működő weboldal URL címe:
+A weboldal jelenleg lokálisan fut: file:///.../handL/index.html
+(Online verzió jelenleg nincs publikálva.)
+
+A weboldal témájának rövid leírása:
+A HandL egy ügyintézési útmutató fiataloknak és felnőtteknek, amely egyszerű, közérthető lépésekben segít eligazodni a banki, iskolai, lakcím-, igazolás- és egyéb hétköznapi ügyintézésben.  
+A cél egy letisztult, könnyen érthető, modern webfelület, amely azonnali segítséget ad.
+
+A saját JavaScript kód helye és működésének leírása:
+A projekt teljes JavaScript működéséért a /js/main.js fájl felel.  
+A kód funkciói:
+1) Automatikusan beírja az aktuális évet a láblécbe.
+2) Mobilon működteti a hamburger menüt.
+3) A Segéd oldalon (guide.html) a „Mutasd” linkekre kattintva lépésről-lépésre útmutatót jelenít meg.
+4) A Diák/Fiatal (youth.html) és Felnőtt (adult.html) oldalon hasonló lépéslistát jelenít meg, kiegészítve hivatalos linkekkel.
+5) A Kapcsolat oldalon (contact.html) ellenőrzi az űrlap mezőit, és piros hibaüzeneteket jelenít meg hiányzó vagy hibás adatok esetén.
+6) A Kezdőlapra (index.html) egy interaktív mini kvíz játékot tesz, amely kérdéseket tölt be, kiértékeli a válaszokat, és visszajelzést ad a felhasználónak.
+
+A használt egyedi fonttípus és annak helye:
+Inter – Google Fonts szolgáltatásból betöltve:  
+https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700
+
+Felhasznált külső források:
+– Google Fonts (Inter betűtípus)  
+– Canva: a hero háttérkép egyedi generálása  
+– ChatGPT (OpenAI): segítség HTML, CSS és JavaScript tervezésében, hibajavításában és optimalizálásában  
+– Böngésző DevTools & VS Code alap kódkiegészítés (nem külső kódrészlet)  
+
+A JavaScript kód és a teljes oldal szerkezete saját készítés.

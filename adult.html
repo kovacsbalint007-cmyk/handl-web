@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Kovács Bálint">
+  <meta name="description" content="HandL - Ügyintézési útmutató felnőtteknek: lakcím, TB, adózás, autó, család, lakhatás.">
+
+  <title>HandL - Felnőtt</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="fejlec">
+    <a class="logo" href="index.html">HandL</a>
+
+    <button class="menu-gomb">
+      ☰
+    </button>
+
+    <nav id="navigacio" class="navigacio">
+      <ul>
+        <li><a href="index.html">Kezdőlap</a></li>
+        <li><a href="youth.html">Diák/Fiatal</a></li>
+        <li><a href="adult.html">Felnőtt</a></li>
+        <li><a href="guide.html">Segéd</a></li>
+        <li><a href="contact.html">Kapcsolat</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="oldal-fejlec">
+      <h1>Felnőtt ügyintézés</h1>
+      <p>Segítünk a hétköznapi, mégis sokszor bonyolult felnőtt ügyekben: lakcím, TB, adózás, autó, lakhatás.</p>
+    </section>
+
+  <section class="kartya-flex">
+
+    <article class="kartya">
+      <span class="kartya-ikon">🏠</span>
+      <h2>Lakcímkártya, lakcím-bejelentés</h2>
+      <p>Átjelentkezés, albérlet, saját ingatlan - mikor, hol és hogyan kell intézni a lakcímváltozást?</p>
+      <a href="#" class="kartya-link" data-ugy="felnott-lakcim">Mutasd</a>
+    </article>
+
+    <article class="kartya">
+      <span class="kartya-ikon">🩺</span>
+      <h2>TB, TAJ, egészségbiztosítás</h2>
+      <p>TAJ-kártya, biztosítási jogviszony, TB fizetés. Mit jelent, ha „rendezett” vagy „rendezetlen” az állapotod?</p>
+      <a href="#" class="kartya-link" data-ugy="felnott-tb">Mutasd</a>
+    </article>
+
+    <article class="kartya">
+      <span class="kartya-ikon">🚗</span>
+      <h2>Autóvásárlás és átírás</h2>
+      <p>Adásvételi, eredetiségvizsga, okmányiroda, illeték. Mik a lépések használt autó vásárlásakor?</p>
+      <a href="#" class="kartya-link" data-ugy="felnott-auto">Mutasd</a>
+    </article>
+
+    <article class="kartya">
+      <span class="kartya-ikon">💼</span>
+      <h2>Munka, adózás, NAV-ügyek</h2>
+      <p>Munkaszerződés, adóelőleg, SZJA-bevallás, online ügyintézés Ügyfélkapun keresztül.</p>
+      <a href="#" class="kartya-link" data-ugy="felnott-munka">Mutasd</a>
+    </article>
+
+  </section>
+  <section class="lepesek-szekcio">
+    <div class="lepesek-doboz" id="lepesek-doboz">
+      <h2 id="lepesek-cim">Válassz egy ügyet a fenti listából</h2>
+      <p id="lepesek-leiras">
+        Kattints egy „Mutasd” linkre valamelyik kártyán, és itt megjelennek hozzá
+        a javasolt lépések, plusz egy hivatalos oldal linkje.
+      </p>
+
+      <ol id="lepesek-lista" class="lepesek-lista">
+      </ol>
+    </div>
+  </section>
+
+  
+  </main>
+
+  <footer class="lablec">
+    <p>© <span id="ev"></span> HandL • Ügyintézési útmutató</p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>

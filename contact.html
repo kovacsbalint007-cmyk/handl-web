@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Kovács Bálint">
+  <meta name="description" content="HandL - Kapcsolat: kérdezz az ügyintézéssel kapcsolatban, jelezd, miben kérsz segítséget.">
+
+  <title>HandL - Kapcsolat</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="fejlec">
+    <a class="logo" href="index.html">HandL</a>
+
+    <button class="menu-gomb">
+      ☰
+    </button>
+
+    <nav id="navigacio" class="navigacio">
+      <ul>
+        <li><a href="index.html">Kezdőlap</a></li>
+        <li><a href="youth.html">Diák/Fiatal</a></li>
+        <li><a href="adult.html">Felnőtt</a></li>
+        <li><a href="guide.html">Segéd</a></li>
+        <li><a href="contact.html">Kapcsolat</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="oldal-fejlec">
+      <h1>Kapcsolat</h1>
+      <p>Ha elakadtál egy ügyintézésben, írd le röviden, miben kérsz segítséget. Ez egy mintaként működő űrlap a projektben.</p>
+    </section>
+
+    <section class="kapcsolat-szekcio">
+      <form class="kapcsolat-urlap" id="kapcsolat-urlap" novalidate> <!--novalidate: lekapcsolja a böngésző beépített validálását--> 
+
+        <!-- 1. Név  -->
+        <div class="urlap-mezo">
+          <label for="nev">Név</label>
+          <input type="text" id="nev" name="nev" placeholder="Teljes neved">
+        </div>
+
+        <!-- 2. Email  -->
+        <div class="urlap-mezo">
+          <label for="email">E-mail cím</label>
+          <input type="email" id="email" name="email" placeholder="pl. te@pelda.hu">
+        </div>
+
+        <!-- 3. Telefon  -->
+        <div class="urlap-mezo">
+          <label for="telefon">Telefonszám</label>
+          <input type="tel" id="telefon" name="telefon" placeholder="pl. +36 30 123 4567">
+        </div>
+
+        <!-- 4. Diák vagy felnőtt? (radio) -->
+        <fieldset class="urlap-mezo"> 
+          <legend>Ki számára intézed az ügyet?</legend> <!--a mezőcsoport „címe”, amit köré rajzol a böngésző-->
+          <div class="radio-csoport">
+            <label>
+              <input type="radio" name="celcsoport" value="diak">
+              Diák / fiatal
+            </label>
+            <label>
+              <input type="radio" name="celcsoport" value="felnott">
+              Felnőtt
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- 5. Ügy típusa (select) -->
+        <div class="urlap-mezo">
+          <label for="ugytipus">Milyen ügyben kérsz segítséget?</label>
+          <select id="ugytipus" name="ugytipus">
+            <option value="">Válassz egy kategóriát…</option>
+            <option value="szemelyes-iratok">Személyes iratok (személyi, lakcím, TAJ, adókártya)</option>
+            <option value="bankszamla">Bankszámla / pénzügyek</option>
+            <option value="munka">Munka / adózás / NAV</option>
+            <option value="lakhatás">Lakhatás / albérlet / lakcím</option>
+            <option value="auto">Autóvásárlás / átírás</option>
+            <option value="egyeb">Egyéb</option>
+          </select>
+        </div>
+
+        <!-- 6. Határidő (date) -->
+        <div class="urlap-mezo">
+          <label for="hatarido">Meddig szeretnéd elintézni? (nem kötelező)</label>
+          <input type="date" id="hatarido" name="hatarido">
+        </div>
+
+        <!-- 7. Üzenet (textarea) -->
+        <div class="urlap-mezo">
+          <label for="uzenet">Röviden írd le az ügyet</label>
+          <textarea id="uzenet" name="uzenet" rows="4" placeholder="Hol akadtál el? Mit nem értesz?"></textarea>
+        </div>
+
+        
+        <!-- 8. Adatkezelés (checkbox) -->
+        <div class="urlap-mezo">
+          <label class="jelolonegyzet-label">
+            <input type="checkbox" id="adatkezeles" name="adatkezeles">
+            Elfogadom, hogy az adataim az oktatási mintaprojekt keretein belül kerülnek felhasználásra.
+          </label>
+        </div>
+
+        <div class="urlap-hibak" id="urlap-hibak" ></div>
+
+        <!-- Küldés gomb -->
+        <div class="urlap-gomb-sor">
+          <button type="submit" class="gomb gomb-kiemelt">Üzenet küldése</button>
+        </div>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="lablec">
+    <p>© <span id="ev"></span> HandL • Ügyintézési útmutató</p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Kovács Bálint">
+  <meta name="description" content="HandL - Ügyintézési Segéd: gyors útmutatók diákoknak és felnőtteknek.">
+
+  <title>HandL - Segéd</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="fejlec">
+    <a class="logo" href="index.html">HandL</a>
+
+    <button class="menu-gomb">
+      ☰
+    </button>
+
+    <nav id="navigacio" class="navigacio">
+      <ul>
+        <li><a href="index.html">Kezdőlap</a></li>
+        <li><a href="youth.html">Diák/Fiatal</a></li>
+        <li><a href="adult.html">Felnőtt</a></li>
+        <li><a href="guide.html">Segéd</a></li>
+        <li><a href="contact.html">Kapcsolat</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Oldal bevezető -->
+    <section class="oldal-fejlec">
+      <h1>Segéd - Gyors útmutatók</h1>
+      <p>Válassz ügytípust, vagy használd a keresőt, hogy megtaláld a neked megfelelő lépéseket.</p>
+    </section>
+
+    <!-- Keresőmező (JS később) -->
+    <section class="kereso-szekcio">
+      <input 
+        type="text" 
+        id="ugykereso" 
+        class="kereso-input"
+        placeholder="Írd be az ügy nevét... pl. 'bankszámla', 'lakcímkártya'">
+    </section>
+
+    
+        <!-- Ügykategóriák -->
+    <section class="kartya-flex">
+
+      <article class="kartya">
+        <span class="kartya-ikon">🪪</span>
+        <h2>Személyes iratok</h2>
+        <p>Személyi igazolvány, lakcím, TB, adókártya - mit hol kell intézni?</p>
+        <a href="#" class="kartya-link" data-ugy="guide-szemelyes-iratok">Mutasd</a>
+      </article>
+
+      <article class="kartya">
+        <span class="kartya-ikon">📚</span>
+        <h2>Oktatás és diákügyek</h2>
+        <p>Diákigazolvány, NEK azonosító, felsőoktatási ügyek.</p>
+        <a href="#" class="kartya-link" data-ugy="guide-oktatas-diak">Mutasd</a>
+      </article>
+
+      <article class="kartya">
+        <span class="kartya-ikon">💼</span>
+        <h2>Munkaügyek</h2>
+        <p>Első munka, NAV regisztráció, adózás, biztosítás.</p>
+        <a href="#" class="kartya-link" data-ugy="guide-munka">Mutasd</a>
+      </article>
+
+      <article class="kartya">
+        <span class="kartya-ikon">🏡</span>
+        <h2>Lakhatás</h2>
+        <p>Lakcímváltozás, albérlet, közüzemi átírások, tulajdoni lap.</p>
+        <a href="#" class="kartya-link" data-ugy="guide-lakhatas">Mutasd</a>
+      </article>
+
+      <article class="kartya">
+        <span class="kartya-ikon">🚗</span>
+        <h2>Autóügyek</h2>
+        <p>Adásvételi, eredetiségvizsga, átírás, biztosítás.</p>
+        <a href="#" class="kartya-link" data-ugy="guide-auto">Mutasd</a>
+      </article>
+
+      <article class="kartya">
+        <span class="kartya-ikon">❇️</span>
+        <h2>Egyéb ügyek</h2>
+        <p>Olyan ügyek, amelyek több kategóriát is érintenek vagy különösen speciálisak.</p>
+        <a href="contact.html">Kérj segítséget</a>
+      </article>
+
+    </section>
+    
+        <!-- ====== LÉPÉSEK DOBOZ – IDE ÍR A JAVASCRIPT ====== -->
+    <section class="lepesek-szekcio">
+      <div class="lepesek-doboz" id="lepesek-doboz">
+        <h2 id="lepesek-cim">Válassz egy ügyet a fenti listából</h2>
+        <p id="lepesek-leiras">
+          Kattints egy „Mutasd” linkre valamelyik kártyán, és itt megjelennek hozzá
+          a javasolt lépések, sorban, érthető nyelven.
+        </p>
+
+        <ol id="lepesek-lista" class="lepesek-lista">
+          <!-- A konkrét lépéseket a JavaScript fogja ide generálni <li> elemekként. -->
+        </ol>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="lablec">
+    <p>© <span id="ev"></span> HandL • Ügyintézési útmutató</p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>
